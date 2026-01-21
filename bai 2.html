@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Chuyển đổi nhiệt độ</title>
+  <script src="js2.js"></script>
+</head>
+<body>
+
+<h2>Ứng dụng chuyển đổi độ C sang độ F</h2>
+
+<!-- Dùng thẻ <label> vì nó là là thẻ dạng inline, nó đi cùng thẻ <input> -->
+<label><b>Nhập độ C</b></label>
+<input type="number" id="inputCelsius" placeholder="Ví dụ: 36,5">
+
+<!-- Dùng nút onclick để gọi đến hàm convertTemperature trong js, () băt buộc để luôn chạy hàm -->
+<button onclick="convertTemperature()">Chuyển đổi</button>
+
+<!-- Dùng thẻ Div khoanh vùng hiểu thị kết quả -->
+<div id="resultArea"></div>
+
+</body>
+</html>

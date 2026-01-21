@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Tính chu vi hình tròn</title>
+    <script src="js4.js"></script>
+</head>
+<body>
+
+<h2>Tính Diện Tích Hình Tròn</h2>
+
+<!-- Dùng thẻ <label> vì nó là là thẻ dạng inline, nó đi cùng thẻ <input> -->
+<label><b>Nhập bán kính Hình Tròn</b></label>
+<input type="number" id="inputRadius" min="0" placeholder="Ví dụ: 15,5">
+
+<!--  điều này nghĩa là chỉ điền được số 0-9 / vẫn lỗi chưa dùng được đúng ý
+  oninput="this.value = this.value.replace(/[^0-9.,.]/g, '')">
+-->
+
+<!-- Dùng nút onclick để gọi đến hàm convertTemperature trong js, () băt buộc để luôn chạy hàm -->
+<button onclick="circumference()">Tính chu vi</button>
+
+<!-- Dùng thẻ Div khoanh vùng hiểu thị kết quả -->
+<div id="resultArea"></div>
+
+</body>
+</html>
